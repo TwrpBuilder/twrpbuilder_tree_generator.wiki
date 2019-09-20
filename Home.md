@@ -17,15 +17,15 @@ sudo apt-get install openjdk-7-jdk # Ubuntu 14.04
 >  ```
 
 ### Get a minimal TWRP source
-> **Recommended version: [`omni_twrp_5.1_cleaned`](https://basketbuild.com/uploads/devs/yshalsager/CAS/twrp/omni_twrp-5.1.1_cleaned.tar.xz)**
+> **Recommended version: [`omni_twrp_5.1_cleaned`](https://www.androidfilehost.com/?fid=1899786940962589838)**
 >
->> Other versions: [**`TWRP Source releases`**](https://basketbuild.com/devs/yshalsager/CAS/twrp)
+>> Other versions: [**`TWRP Source releases`**](https://www.androidfilehost.com/?w=files&flid=248417)
 >
->> Get the right version of source i.e. don't try higher version then your stock ROM unless you're using a custom kernel which supports the latest source.
+>> Get the right version of the source i.e. don't try higher version then your stock ROM unless you're using a custom kernel which supports the latest source.
 
 ```bash
 # Download the desired source (for ex: 5.1_norepo)
-aria2c -x16 -s16 https://basketbuild.com/uploads/devs/yshalsager/CAS/twrp/omni_twrp-5.1.1_cleaned.tar.xz
+aria2c -x16 -s16 URL
 # Extract the source:
 tar -xvf omni_twrp-5.1.1_cleaned.tar.xz --directory ~/twrp/
 ```
@@ -101,7 +101,7 @@ make -j4 recoveryimage
 >>make: *** No rule to make target 'device/generic/goldfish/fstab.goldfish', needed by ..... Stop.
 >>```
 >> Clone **`device/generic/goldfish`** repo with the same version as the twrp source.
-For instance, if you're using 5.1 source, use:
+For instance, if you're using 5.1 sources, use:
 >>```bash
 >>git clone https://android.googlesource.com/device/generic/goldfish -b android-5.1.1_r28 device/generic/goldfish
 >>```
